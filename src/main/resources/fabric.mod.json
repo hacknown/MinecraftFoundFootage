@@ -67,9 +67,7 @@
 		"mod-menu": "*"
 	},
 	"breaks": {
-		"sodium": "*",
 		"create": "*",
-		"iris": "*",
 		"optifine": "*",
 		"phosphor": "*",
 		"indium": "*",
